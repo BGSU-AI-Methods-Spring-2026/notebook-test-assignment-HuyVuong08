@@ -27,7 +27,6 @@ def test_handles_duplicates_and_order_irrelevant():
     result = intersection([1, 1, 2, 3], [3, 3, 1])
     assert set(result) == {1, 3}
 
-
 def test_no_overlap_returns_empty():
     intersection = _load_intersection_func()
     assert intersection([4, 5], [6, 7]) == []
